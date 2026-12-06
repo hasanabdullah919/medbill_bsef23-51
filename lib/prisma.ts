@@ -9,9 +9,10 @@ export function getPrisma() {
   if (!cache.__medbillPrisma) {
     const connection = new URL(process.env.DATABASE_URL);
     connection.searchParams.delete("sslmode");
+    const local = ["localhost", "127.0.0.1", "[::1]"].includes(connection.hostname);
     cache.__medbillPrisma = new PrismaClient({
       adapter: new PrismaPg({ connectionString: connection.toString(), max: 3, connectionTimeoutMillis: 15_000,
-        ssl: { ca: readFileSync(path.join(process.cwd(), "certs/supabase-ca.crt"), "utf8"), rejectUnauthorized: true } }),
+        ssl: local ? false : { ca: readFileSync(path.join(process.cwd(), "certs/supabase-ca.crt"), "utf8"), rejectUnauthorized: true } }),
     });
   }
   return cache.__medbillPrisma;

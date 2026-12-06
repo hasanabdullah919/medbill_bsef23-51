@@ -1,0 +1,648 @@
+{
+  "project": "MedBill",
+  "group_id": "BSEF23-51",
+  "prepared_on": "2026-12-06",
+  "timezone": "Asia/Karachi",
+  "jira_destination": {
+    "site": "https://medbill-bsef23-51.atlassian.net",
+    "project_key": "SCRUM",
+    "project_name": "MedBill",
+    "epic": "SCRUM-13",
+    "saved_filter": "https://medbill-bsef23-51.atlassian.net/issues?filter=10034"
+  },
+  "sync_status": "D1 only synchronized on 6 December 2026: epic SCRUM-13 plus 13 child records, all Done, all labelled d1-retrospective. M1 and D2 items remain local proposals and were not published.",
+  "baseline": {
+    "repository": "https://github.com/hasanabdullah919/medbill_bsef23-51",
+    "runtime_commit": "4350ab2",
+    "main_commit": "8c19e63",
+    "documented_verification_date": "2026-10-14",
+    "d1_report": "MedBill_D1_READY_TO_SEND_2026-11-03/02_OPTIONAL_IF_REQUESTED/MedBill_D1_Report_Editable.docx"
+  },
+  "assignees": "Unassigned until intended Jira accounts are resolved; team role descriptions are not evidence of individual completion.",
+  "sprints": "Record actual future sprint dates only; D1 retrospective entries do not imply Jira was used during D1.",
+  "items": [
+    {
+      "reference": "PLAN-01",
+      "epic": "D1 foundation",
+      "issue_type": "Task",
+      "summary": "[PLAN-01] Document product scope, Scrum approach and prioritized backlog",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: D1 report describes product vision, scope boundaries, story acceptance criteria, team roles and Definition of Done.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/tree/main/D1-FINAL"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-22",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-22",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "DES-01",
+      "epic": "D1 foundation",
+      "issue_type": "Story",
+      "summary": "[DES-01] Establish Next.js, PostgreSQL and private PDF storage architecture",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: D1 architecture and schema match the implemented claim workflow.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/61ed3aa",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/prisma/schema.prisma"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-23",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-23",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "AUTH-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[AUTH-01] Implement Biller and Admin demo sign-in",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Valid credentials establish a signed session; invalid credentials and unauthenticated protected requests are rejected.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-14",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-14",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "PAT-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[PAT-01] Capture patient and insurance details",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: A biller can enter patient and insurance data; missing required values block saving.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-16",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-16",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "CLM-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[CLM-01] Create a manual single-service claim",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: A complete provider, service, diagnosis, procedure and charge entry reaches validation.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-15",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-15",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "PDF-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[PDF-01] Extract a PDF into an editable claim",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Supported synthetic PDFs populate editable claim fields; invalid files are rejected; scanned inputs use OCR.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-17",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-17",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "REV-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[REV-01] Review and correct claim fields",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Entered or extracted values remain editable before validation and saving.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-18",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-18",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "VAL-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[VAL-01] Validate required fields and formats",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Explainable missing-field, code-format, date and charge errors appear and block invalid saving. Payer acceptance is outside this criterion.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-19",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-19",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "DB-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[DB-01] Persist validated drafts and show recent history",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Claims persist in PostgreSQL and appear in recent history with patient, insurance and document relationships.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-20",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-20",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "CMS-01",
+      "epic": "D1 claim intake",
+      "issue_type": "Story",
+      "summary": "[CMS-01] Display printable CMS-1500-style preview",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: A saved claim opens a populated preview suitable for browser print/PDF; it is not a certified submission.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/de3e418",
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-21",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-21",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "QA-01",
+      "epic": "D1 verification",
+      "issue_type": "Task",
+      "summary": "[QA-01] Record D1 local and production verification",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Recorded 14 October evidence covers lint/build, five local and five production browser tests, migration, and protected APIs.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/blob/main/docs/production-verification.md"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-24",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-24",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "DOC-01",
+      "epic": "D1 verification",
+      "issue_type": "Task",
+      "summary": "[DOC-01] Prepare D1 report and demonstration package",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: D1 report, synthetic demo fixtures, source snapshot and demo instructions are available.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/tree/main/D1-FINAL"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-25",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-25",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "OPS-01",
+      "epic": "D1 verification",
+      "issue_type": "Task",
+      "summary": "[OPS-01] Document branches and contribution workflow",
+      "phase": "D1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "d1",
+        "retrospective-entry"
+      ],
+      "description": "Retrospective D1 record prepared on 6 December 2026 from the submitted D1 report and repository evidence. This does not establish historical Jira sprint dates or new M1 development. Completion reflects documented D1 verification; no fresh test run is claimed.\n\nAcceptance criteria: Stable main, integration testing, feature/fix branches and review/check procedure are documented. Hosted CI remains future work.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/commit/984b6d5"
+      ],
+      "target_date": null,
+      "jira_key": "SCRUM-26",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-26",
+      "jira_status": "Done",
+      "jira_issue_type": "Feature",
+      "jira_labels": [
+        "d1-retrospective"
+      ]
+    },
+    {
+      "reference": "PLAN-M1-01",
+      "epic": "M1 delivery",
+      "issue_type": "Task",
+      "summary": "[PLAN-M1-01] Reconstruct D1 baseline and establish M1 backlog",
+      "phase": "M1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Create deduplicated Jira issues from D1 evidence; label retrospective entries; separate completed baseline from new work; do not fabricate historic sprint activity.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-06",
+      "jira_key": "SCRUM-36",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-36",
+      "jira_status": "Done",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Local acceptance verified 6 December 2026; hosted release and academic endorsement remain pending."
+    },
+    {
+      "reference": "PAT-02",
+      "epic": "M1 patient management",
+      "issue_type": "Story",
+      "summary": "[PAT-02] Search and reuse existing patients and insurance",
+      "phase": "M1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Authorized biller can search patients, select an existing patient and policy for a new claim, and avoid creating duplicate records through reuse.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-08",
+      "jira_key": "SCRUM-28",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-28",
+      "jira_status": "Done",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Local acceptance verified 6 December 2026; hosted release and academic endorsement remain pending."
+    },
+    {
+      "reference": "PAT-03",
+      "epic": "M1 patient management",
+      "issue_type": "Story",
+      "summary": "[PAT-03] Edit patient and insurance details safely",
+      "phase": "M1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Authorized biller can validate and save patient/policy corrections; clearly define whether changes affect previously saved claim previews and test that behavior.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-08",
+      "jira_key": "SCRUM-29",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-29",
+      "jira_status": "Done",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Local acceptance verified 6 December 2026; hosted release and academic endorsement remain pending."
+    },
+    {
+      "reference": "CLM-02",
+      "epic": "M1 patient management",
+      "issue_type": "Story",
+      "summary": "[CLM-02] Search and filter saved claims",
+      "phase": "M1",
+      "target_status": "Done",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Authorized users can search claims by number or patient and filter by supported status; no-result and invalid-input cases behave clearly.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-08",
+      "jira_key": "SCRUM-30",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-30",
+      "jira_status": "Done",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Local acceptance verified 6 December 2026; hosted release and academic endorsement remain pending."
+    },
+    {
+      "reference": "QA-M1-01",
+      "epic": "M1 delivery",
+      "issue_type": "Task",
+      "summary": "[QA-M1-01] Verify M1 increment and D1 regressions",
+      "phase": "M1",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Relevant lint/build/browser tests cover new behavior, authorization, persistence and existing manual/PDF claim flows; record actual results.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-09",
+      "jira_key": "SCRUM-31",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-31",
+      "jira_status": "To Do",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Release or human review prerequisites remain open. See M1 epic SCRUM-27."
+    },
+    {
+      "reference": "DOC-M1-01",
+      "epic": "M1 delivery",
+      "issue_type": "Task",
+      "summary": "[DOC-M1-01] Update repository and Scrum evidence",
+      "phase": "M1",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: README describes the current increment; link actual commits/PRs and contributors; record real sprint dates, goals, story outcomes and remaining backlog. Verify supervisor collaborator access without assuming it.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-09",
+      "jira_key": "SCRUM-32",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-32",
+      "jira_status": "To Do",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Release or human review prerequisites remain open. See M1 epic SCRUM-27."
+    },
+    {
+      "reference": "DOC-M1-02",
+      "epic": "M1 delivery",
+      "issue_type": "Task",
+      "summary": "[DOC-M1-02] Prepare official M1 report",
+      "phase": "M1",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Use official template and page budget; include baseline versus new progress, screenshots, repository evidence, justified completion metric, risks and remaining timeline.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-09",
+      "jira_key": "SCRUM-33",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-33",
+      "jira_status": "To Do",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Release or human review prerequisites remain open. See M1 epic SCRUM-27."
+    },
+    {
+      "reference": "DOC-M1-03",
+      "epic": "M1 delivery",
+      "issue_type": "Task",
+      "summary": "[DOC-M1-03] Demonstrate increment and obtain supervisor endorsement",
+      "phase": "M1",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Both members can explain their contribution; show working synthetic-data flows; record feedback and obtain actual endorsement before upload.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-10",
+      "jira_key": "SCRUM-34",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-34",
+      "jira_status": "To Do",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Release or human review prerequisites remain open. See M1 epic SCRUM-27."
+    },
+    {
+      "reference": "DOC-M1-04",
+      "epic": "M1 delivery",
+      "issue_type": "Task",
+      "summary": "[DOC-M1-04] Submit endorsed report to official M1 form",
+      "phase": "M1",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "m1"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: After endorsement, submit final PDF with correct group/project details and retain submission confirmation. Human approval is needed before final submission unless explicitly authorized.",
+      "evidence": [
+        "https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2"
+      ],
+      "target_date": "2026-12-11",
+      "jira_key": "SCRUM-35",
+      "jira_url": "https://medbill-bsef23-51.atlassian.net/browse/SCRUM-35",
+      "jira_status": "To Do",
+      "jira_parent": "SCRUM-27",
+      "verification_scope": "Release or human review prerequisites remain open. See M1 epic SCRUM-27."
+    },
+    {
+      "reference": "USR-01",
+      "epic": "D2 remaining product",
+      "issue_type": "Story",
+      "summary": "[USR-01] Manage organization users and reference data",
+      "phase": "D2",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "d2"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Authorized admins can create, update and deactivate users/reference records with access checks.",
+      "evidence": [],
+      "target_date": null
+    },
+    {
+      "reference": "PAY-01",
+      "epic": "D2 remaining product",
+      "issue_type": "Story",
+      "summary": "[PAY-01] Record payments, adjustments and denials",
+      "phase": "D2",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "d2"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Auditable transactions correctly update claim balances and outcomes; reversal behavior is verified.",
+      "evidence": [],
+      "target_date": null
+    },
+    {
+      "reference": "RPT-01",
+      "epic": "D2 remaining product",
+      "issue_type": "Story",
+      "summary": "[RPT-01] Produce reconciled revenue and aging reports",
+      "phase": "D2",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "d2"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Report totals reconcile against stored claims and transactions.",
+      "evidence": [],
+      "target_date": null
+    },
+    {
+      "reference": "AI-01",
+      "epic": "D2 remaining product",
+      "issue_type": "Story",
+      "summary": "[AI-01] Evaluate a denial-risk experiment",
+      "phase": "D2",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "d2"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Use an approved dataset and documented evaluation with explainable limitations; do not present synthetic accuracy as clinical validity.",
+      "evidence": [],
+      "target_date": null
+    },
+    {
+      "reference": "INT-01",
+      "epic": "D2 remaining product",
+      "issue_type": "Story",
+      "summary": "[INT-01] Confirm payer, eligibility and official export requirements",
+      "phase": "D2",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "d2"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Document supervisor-approved scope, external dependencies and testable integration criteria before implementation.",
+      "evidence": [],
+      "target_date": null
+    },
+    {
+      "reference": "OPS-02",
+      "epic": "D2 remaining product",
+      "issue_type": "Task",
+      "summary": "[OPS-02] Add hosted CI and release checks",
+      "phase": "D2",
+      "target_status": "To Do",
+      "labels": [
+        "medbill",
+        "d2"
+      ],
+      "description": "Planned M1/D2 work. Do not mark Done until the acceptance criteria and relevant checks pass.\n\nAcceptance criteria: Relevant lint/build/tests run on PRs; release and operational controls are documented and verified.",
+      "evidence": [],
+      "target_date": null
+    }
+  ],
+  "m1_sync_status": "6 December 2026: epic SCRUM-27 and nine children SCRUM-28 through SCRUM-36 created in MedBill Jira. Local feature acceptance and baseline planning recorded Done; release/report review/endorsement/submission remain open. No historical sprint execution is claimed."
+}

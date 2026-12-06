@@ -33,7 +33,7 @@ export function LoginForm() {
   return <main className="d1-login-page">
     <section className="d1-login-shell">
       <div className="d1-login-intro">
-        <span className="d1-chip light">D1 WORKING PROTOTYPE</span>
+        <span className="d1-chip light">M1 WORKING PROTOTYPE</span>
         <div className="d1-logo"><b>M</b><span>MedBill</span></div>
         <h1>From claim information to a validated draft.</h1>
         <p>Create a claim manually or upload a synthetic PDF, review the extracted fields, validate the claim and generate a CMS-1500-style preview.</p>
@@ -52,7 +52,7 @@ export function LoginForm() {
         <label>Password<input aria-label="Password" type="password" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="Enter the demo password" autoComplete="current-password" required /></label>
         <div className="d1-demo-credentials"><strong>Demo credentials</strong><span>{role === "admin" ? "admin@medbill.demo" : "biller@medbill.demo"}</span><span>D1Demo2026!</span></div>
         {error && <div className="d1-alert error" role="alert">{error}</div>}
-        <button className="d1-primary wide" disabled={busy}>{busy ? "Signing in…" : "Open D1 workspace"}</button>
+        <button className="d1-primary wide" disabled={busy}>{busy ? "Signing in…" : "Open workspace"}</button>
       </form>
     </section>
   </main>;
