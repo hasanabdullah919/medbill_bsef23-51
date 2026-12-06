@@ -3,6 +3,8 @@
 Prepared 6 December 2026. This package contains locally verified M1 implementation evidence and supervisor review drafts.
 
 - `MedBill_M1_Professor_Presentation.pptx`: 12 editable slides with speaking notes and sources on every slide. Use PowerPoint Presenter View to read the notes.
+- `MedBill_D1_M1_Explanation_Notes.pdf`: two-page companion summary of D1, M1, remaining work and a short explanation to practise.
+- `MedBill_D1_M1_Explanation_Notes.docx`: editable version of the companion notes.
 - `MedBill_M1_Progress_Report.docx`: editable eight-page report based on the official Form11.5 template.
 - `MedBill_M1_Progress_Report.pdf`: matching eight-page PDF for review. Obtain supervisor endorsement before final submission.
 
