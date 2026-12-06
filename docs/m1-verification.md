@@ -24,3 +24,9 @@ The isolated database and downloaded PostgreSQL binaries are temporary under `/t
 Repair/reconnect the intended hosted database, take a backup, test and apply the snapshot migration, deploy the reviewed branch, and rerun hosted checks. Verify supervisor repository access against the required account. The collaborator list includes `fydpdse-2526`, but its identity as Mr Umair Babar has not been established.
 
 Student contributions, actual Scrum sprint execution, supervisor feedback, endorsement and final upload remain human review items. Retrospective D1 Jira entries do not establish past sprint dates. No whole-product completion percentage or payer acceptance is claimed.
+
+## Jira and review handover
+
+M1 epic [SCRUM-27](https://medbill-bsef23-51.atlassian.net/browse/SCRUM-27) is In Progress. Nine child records were created on 6 December: PAT-02/SCRUM-28, PAT-03/SCRUM-29, CLM-02/SCRUM-30 and baseline planning/SCRUM-36 are Done for their stated local criteria. Hosted QA/SCRUM-31, repository/Scrum review/SCRUM-32, report/presentation review/SCRUM-33, supervisor endorsement/SCRUM-34 and final submission/SCRUM-35 remain To Do. The epic displays 4/9 items Done (44%); this is an unweighted delivery-task count, not whole-product completion.
+
+[Draft PR #2](https://github.com/hasanabdullah919/medbill_bsef23-51/pull/2) targets `main` to isolate the M1 diff, because `testing` predates the completed D1 runtime. This exception avoids mixing old D1 commits into the feature review. No branch merge has been performed. Presentation/report drafts are included in `M1-FINAL/` after the documentation handover commit.
