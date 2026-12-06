@@ -10,6 +10,8 @@ export type ClaimSource = "manual" | "pdf";
 
 export type ClaimFormData = {
   source: ClaimSource;
+  patientId?: string;
+  insuranceId?: string;
   sourceDocumentId?: string | null;
   patientFirstName: string;
   patientLastName: string;

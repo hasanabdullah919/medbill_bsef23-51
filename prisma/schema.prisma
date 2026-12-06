@@ -69,6 +69,7 @@ model Insurance {
 model Claim {
   id                String     @id @default(uuid()) @db.Uuid
   claimNumber       String     @unique
+  patientSnapshot   Json?
   patientId         String     @db.Uuid
   insuranceId       String     @db.Uuid
   sourceDocumentId  String?    @db.Uuid

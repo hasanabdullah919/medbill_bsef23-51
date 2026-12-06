@@ -1,0 +1,26 @@
+# MedBill M1 verification
+
+Date: 6 December 2026, Asia/Karachi. Baseline: `984b6d5`; branch: `feature/m1-patient-claims`.
+
+## Observed results
+
+- ESLint and TypeScript passed.
+- Production build passed. Next.js reports a dependency security advisory. The first invocation stopped for that reminder; the subsequent invocation completed. Security remediation is outside this feature increment and is a release prerequisite.
+- All three Prisma migrations applied to isolated PostgreSQL 16.15.
+- Nine Playwright tests passed: five D1 regressions and four M1 acceptance tests.
+- The D1 regressions cover sign-in, manual claim persistence and preview, PDF extraction and save, rejected credentials and Admin technical access.
+- M1 checks cover reuse of the same patient and insurance IDs across two claims, directory/policy updates, unchanged older claim snapshots, future intake using corrected details, stale update rejection, session protection, malformed inputs and foreign policies, empty/status searches, 390-pixel responsive layout, and stable 20+1 pagination for both registers.
+- A separate rollback-only verification passed: the actual M1 SQL backfilled a legacy row with a null snapshot; changing the related patient did not change the captured name/member ID.
+- Six screenshots captured from the local application using synthetic fixture data. They are evidence of local behavior, not hosted deployment.
+
+## Environment and limits
+
+The configured Supabase runtime and migration URLs both reject connection with a missing tenant/user error. No production migration or M1 deployment is claimed. To avoid changing the hosted database configuration, verification used an isolated PostgreSQL cluster on loopback port 55432. Only the runtime process received the local URL overrides; `.env.local` was preserved. PDF regression used the existing configured R2 storage and a synthetic fixture.
+
+The isolated database and downloaded PostgreSQL binaries are temporary under `/tmp/medbill-m1-pg`. To resume after a restart, initialize an isolated database, migrate, seed synthetic claims through the app and rerun checks. Do not rely on temporary test data as a production backup.
+
+## Release and academic gates
+
+Repair/reconnect the intended hosted database, take a backup, test and apply the snapshot migration, deploy the reviewed branch, and rerun hosted checks. Verify supervisor repository access against the required account. The collaborator list includes `fydpdse-2526`, but its identity as Mr Umair Babar has not been established.
+
+Student contributions, actual Scrum sprint execution, supervisor feedback, endorsement and final upload remain human review items. Retrospective D1 Jira entries do not establish past sprint dates. No whole-product completion percentage or payer acceptance is claimed.

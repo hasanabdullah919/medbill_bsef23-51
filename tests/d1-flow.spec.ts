@@ -6,14 +6,14 @@ async function login(page: Page, role: "Biller" | "Admin" = "Biller") {
   await page.getByRole("button", { name: role }).click();
   await page.getByLabel("Email").fill(role === "Admin" ? "admin@medbill.demo" : "biller@medbill.demo");
   await page.getByLabel("Password").fill("D1Demo2026!");
-  await page.getByRole("button", { name: "Open D1 workspace" }).click();
+  await page.getByRole("button", { name: "Open workspace" }).click();
   await expect(page.getByRole("heading", { name: "Create a claim from a form or a PDF." })).toBeVisible();
 }
 
-test("sign-in opens the scoped D1 workspace", async ({ page }) => {
+test("sign-in opens the scoped M1 workspace", async ({ page }) => {
   await login(page);
-  await expect(page.getByText("D1 WORKING PROTOTYPE").first()).toBeVisible();
-  await expect(page.getByText(/No payer submission, payment posting or insurer approval/)).toBeVisible();
+  await expect(page.getByText("M1 WORKING PROTOTYPE").first()).toBeVisible();
+  await expect(page.getByText(/Drafts are not submitted to an insurer/)).toBeVisible();
   await expect(page.getByRole("button", { name: "Upload PDF claim" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Enter manually" })).toBeVisible();
 });
@@ -54,7 +54,7 @@ test("invalid credentials are refused", async ({ page }) => {
   await page.goto("/login");
   await page.getByLabel("Email").fill("biller@medbill.demo");
   await page.getByLabel("Password").fill("wrong-password");
-  await page.getByRole("button", { name: "Open D1 workspace" }).click();
+  await page.getByRole("button", { name: "Open workspace" }).click();
   await expect(page.locator(".d1-alert[role='alert']")).toContainText("Use the demo account");
 });
 
